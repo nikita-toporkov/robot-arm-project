@@ -1,0 +1,59 @@
+W1209 10:54:22.476000 27772 site-packages\torch\utils\flop_counter.py:113] triton not found; flop counting will not work for triton kernels
+INFO 2026-12-09 10:54:25 _rollout.py:252 Building rollout context...
+INFO 2026-12-09 10:54:25 \context.py:513 Loading policy from 'outputs\train\smolvla_three_objects\checkpoints\090000\pretrained_model'...
+Loading  HuggingFaceTB/SmolVLM2-500M-Video-Instruct weights ...
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/489 [00:00<?, ?it/s]Loading weights:   7%|6         | 34/489 [00:00<00:01, 306.10it/s]Loading weights:  13%|#3        | 65/489 [00:00<00:01, 306.52it/s]Loading weights:  20%|#9        | 96/489 [00:00<00:01, 296.17it/s]Loading weights:  26%|##5       | 126/489 [00:00<00:01, 287.76it/s]Loading weights:  32%|###2      | 158/489 [00:00<00:01, 298.28it/s]Loading weights:  38%|###8      | 188/489 [00:00<00:01, 298.80it/s]Loading weights:  45%|####4     | 218/489 [00:00<00:00, 282.45it/s]Loading weights:  51%|#####     | 247/489 [00:00<00:00, 280.06it/s]Loading weights:  57%|#####6    | 277/489 [00:00<00:00, 283.42it/s]Loading weights:  69%|######8   | 336/489 [00:01<00:00, 372.01it/s]Loading weights:  82%|########1 | 399/489 [00:01<00:00, 437.96it/s]Loading weights:  96%|#########6| 471/489 [00:01<00:00, 520.36it/s]Loading weights: 100%|##########| 489/489 [00:01<00:00, 380.24it/s]
+Reducing the number of VLM layers to 16 ...
+INFO 2026-12-09 10:54:29 etrained.py:278 Loading weights from local directory
+INFO 2026-12-09 10:54:30 \context.py:550 Policy loaded: type=smolvla, device=cuda
+INFO 2026-12-09 10:54:30 \context.py:659 Creating inference engine (type=rtc)...
+INFO 2026-12-09 10:54:30 \factory.py:193 Creating inference engine: rtc
+INFO 2026-12-09 10:54:30 ence\rtc.py:211 RTCInferenceEngine initialized (torch.compile disabled, no warmup needed)
+INFO 2026-12-09 10:54:30 \context.py:392 Connecting robot (so_follower)...
+INFO 2026-12-09 10:54:35 a_opencv.py:198 OpenCVCamera(2) connected.
+INFO 2026-12-09 10:54:40 a_opencv.py:198 OpenCVCamera(0) connected.
+INFO 2026-12-09 10:54:40 follower.py:128 black_follower SOFollower connected.
+INFO 2026-12-09 10:54:40 \context.py:394 Robot connected: so_follower
+INFO 2026-12-09 10:54:40 \context.py:397 Captured initial robot position (6 keys)
+INFO 2026-12-09 10:54:40 \context.py:684 Rollout context assembled successfully
+INFO 2026-12-09 10:54:40 _rollout.py:256 Rollout strategy: base
+INFO 2026-12-09 10:54:40 _rollout.py:257 Robot: so100_follower | FPS: 30 | Duration: 40.0s
+INFO 2026-12-09 10:54:40 ies\core.py:110 Starting inference engine...
+INFO 2026-12-09 10:54:40 ence\rtc.py:350 Resetting RTC inference state (policy + processors + queue)
+INFO 2026-12-09 10:54:40 ence\rtc.py:279 RTC inference thread started
+INFO 2026-12-09 10:54:40 ies\core.py:114 Inference engine started
+INFO 2026-12-09 10:54:40 gies\base.py:42 Base strategy ready
+INFO 2026-12-09 10:54:40 _rollout.py:272 Rollout setup complete, starting rollout...
+INFO 2026-12-09 10:54:40 ence\rtc.py:308 Resuming RTC inference thread
+INFO 2026-12-09 10:54:40 gies\base.py:60 Base strategy control loop started
+INFO 2026-12-09 10:54:45 t\status.py:113 Rollout: loop 30.0/30 Hz · over budget 0/149 · starved 0 · turnaround 640.5 ms (worst 1031.0) · GPU 2.75/8.0 GiB
+INFO 2026-12-09 10:54:50 t\status.py:113 Rollout: loop 30.0/30 Hz · over budget 0/150 · starved 0 · turnaround 594.0 ms (worst 609.0) · GPU 2.75/8.0 GiB
+INFO 2026-12-09 10:54:55 t\status.py:113 Rollout: loop 30.0/30 Hz · over budget 0/150 · starved 0 · turnaround 609.0 ms (worst 672.0) · GPU 2.75/8.0 GiB
+INFO 2026-12-09 10:55:00 t\status.py:113 Rollout: loop 30.0/30 Hz · over budget 0/150 · starved 0 · turnaround 578.0 ms (worst 593.0) · GPU 2.75/8.0 GiB
+INFO 2026-12-09 10:55:05 t\status.py:113 Rollout: loop 30.0/30 Hz · over budget 0/150 · starved 0 · turnaround 640.0 ms (worst 703.0) · GPU 2.75/8.0 GiB
+INFO 2026-12-09 10:55:07 s\process.py:90  Shutdown signal 2 received. Cleaning up…
+INFO 2026-12-09 10:55:07 gies\base.py:93 Base strategy control loop ended
+INFO 2026-12-09 10:55:07 le_timer.py:617 Cadence summary — whole run · target 30 Hz (33.3 ms budget per tick): 794 ticks, 793 judged
+  effective cadence: 29.98 Hz over 26.4 s measured
+  ticks over the 33.3 ms work budget: 0/793 (0.0%) — work mean 2.1 ms, worst 3.8 ms
+  loop-body steps (share of measured work):
+    observe      mean   1.28 ms · worst   1.78 ms ·  60.2% of work · 794 calls
+    process_obs  mean   0.32 ms · worst   1.96 ms ·  14.9% of work · 794 calls
+    telemetry    mean   0.00 ms · worst   0.05 ms ·   0.1% of work · 794 calls
+    query        mean   0.01 ms · worst   0.04 ms ·   0.4% of work · 794 calls
+    infer        mean   0.08 ms · worst   0.28 ms ·   3.7% of work · 762 calls
+    send         mean   0.26 ms · worst   0.50 ms ·  11.6% of work · 762 calls
+  pacing headroom: 31.2 ms slept per tick on average (max 31.7 ms) — near zero means the loop is saturated
+INFO 2026-12-09 10:55:07 ies\core.py:297 Stopping inference engine...
+INFO 2026-12-09 10:55:07 ence\rtc.py:283 Stopping RTC inference thread...
+INFO 2026-12-09 10:55:07 ence\rtc.py:659 Discarding action chunk computed before an engine reset or hold
+INFO 2026-12-09 10:55:07 ence\rtc.py:292 RTC inference thread stopped
+INFO 2026-12-09 10:55:07 ies\core.py:319 Returning robot to initial position before shutdown...
+INFO 2026-12-09 10:55:10 ies\core.py:325 Disconnecting robot: disable_torque_on_disconnect=True; a prior hold command does not guarantee pose retention after disconnect
+INFO 2026-12-09 10:55:11 a_opencv.py:637 OpenCVCamera(2) disconnected.
+INFO 2026-12-09 10:55:11 a_opencv.py:637 OpenCVCamera(0) disconnected.
+INFO 2026-12-09 10:55:11 follower.py:221 black_follower SOFollower disconnected.
+INFO 2026-12-09 10:55:11 ies\base.py:102 Base strategy teardown complete
+INFO 2026-12-09 10:55:11 _rollout.py:285 Rollout finished
+Terminate batch job (Y/N)? 

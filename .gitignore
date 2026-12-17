@@ -1,0 +1,16 @@
+# Large local artifacts (downloaded or regenerated, never committed)
+models/
+outputs/
+*.safetensors
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
